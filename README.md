@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Enrique
 
-<!--
-**enriquebrunpantoja-ai/enriquebrunpantoja-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst focused on business analytics, machine learning, and data-driven decision making.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python  
+SQL  
+Pandas  
+Machine Learning  
+Business Analytics  
+Data Visualization  
+
+## Projects
+
+• SaaS Customer Churn Analysis  
+Customer churn prediction model identifying $21,500 in revenue at risk.  
+GitHub: https://github.com/TU-USUARIO/saas-customer-churn-analysis
+
+## Currently Learning
+
+SQL for Data Analysis  
+Advanced Business Analytics
